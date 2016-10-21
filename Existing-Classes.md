@@ -1,16 +1,16 @@
-### Classes Existentes:
-1. Classe Base de testes
-<br> 1.1. Aplica a Rule ScreenshotRule, que tira uma screenshot do momento em que uma falha ocorrer.
-<br> 1.2. Define o comportamento do beforeClass()
-<br> 1.3. Define o comportamento do afterClass()
-2. Classe Selenium
-3. Classe Configuração
-4. Classes Utils
-<br>4.1. **Metodos**
+### Existing Classes:
+1. Base of Tests Class:
+<br> 1.1. Apply the rule `ScreenshotRule`, this rule took a screenshot in the exact moment of the test fail.
+<br> 1.2. Define the behavior of beforeClass()
+<br> 1.3. Define the behavior of afterClass()
+2. Selenium Class
+3. Configuration Class
+4. Utils Class
+<br>4.1. **Methods**
 <br>4.1.1. getPathOfImageFile()
 <br>4.1.2. setPathToAttachFile(imageExtension)
 <br>4.1.3. removeScreenshots()
-<br>4.2. **Data**
+<br>4.2. **Date**
 <br>4.2.1. dateCurrent()
 <br>4.2.2. dateFutureDay()
 <br>4.2.3. dateFutureYear()
