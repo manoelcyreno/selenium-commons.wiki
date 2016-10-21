@@ -1,5 +1,8 @@
 ### Classes Existentes:
 1. Classe Base de testes
+<br> 1.1. Aplica a Rule ScreenshotRule, que tira uma screenshot do momento em que uma falha ocorrer.
+<br> 1.2. Define o comportamento do beforeClass()
+<br> 1.3. Define o comportamento do afterClass()
 2. Classe Selenium
 3. Classe Configuração
 4. Classes Utils
