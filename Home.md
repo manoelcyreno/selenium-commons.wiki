@@ -2,14 +2,14 @@
 
 O Framework de Testes baseado em Selenium é uma ferramenta para agilizar o processo de desenvolvimento de testes automáticos, criando uma base minima de infra-estrutura que possa ser aproveitada para qualquer projeto do GS-Br fullcycle 
 
-### Módulos previstos:
-* Classe Base de testes
-* Classe Selenium
-* Classe Configuração
-* Classes Utils
-** Metodos
-** Data
-** Wait
+### Classes Existentes:
+1. Classe Base de testes
+2. Classe Selenium
+3. Classe Configuração
+4. Classes Utils:
+4.1. Metodos
+4.2. Data
+4.3. Wait
 
 ### Objetivo do wiki do projeto
 
