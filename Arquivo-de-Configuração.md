@@ -1,5 +1,8 @@
 ### Configuração:
 
+Altere o arquivo de configuração para funcionar de acordo com o esperado:
+Ele fica localizado em: `com/liferay/gs/testFramework/configuration.properties`
+
 environment=`URL da pagina inicial`
 > Exemplo: http://www.google.com.br
 
