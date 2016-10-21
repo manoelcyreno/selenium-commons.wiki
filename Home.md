@@ -1,7 +1,7 @@
-# Bem vindo ao WIKI do Framework de Testes baseado em Selenium
+# Welcome to Framework Tests based on Selenium
 
-O Framework de Testes baseado em Selenium é uma ferramenta para agilizar o processo de desenvolvimento de testes automáticos, criando uma base minima de infra-estrutura que possa ser aproveitada para qualquer projeto do GS-Br fullcycle 
+The Framework Tests based on Selenium is one tools with focus on accelerate the development of automated tests process, creating a minimum database of infrastructure to be used in any kind of GS fullcycle project.
 
-### Objetivo do wiki do projeto
+## Goal of wiki project
 
-Centralizar todas as informações relacionadas ao desenvolvimento do projeto, a fim de permitir o rápido acesso a elas.
+Centralize all information related to the development of automated tests of the project, to allow quick access to them.
