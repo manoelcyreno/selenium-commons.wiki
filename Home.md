@@ -6,10 +6,10 @@ O Framework de Testes baseado em Selenium é uma ferramenta para agilizar o proc
 1. Classe Base de testes
 2. Classe Selenium
 3. Classe Configuração
-4. Classes Utils:
-4.1. Metodos
-4.2. Data
-4.3. Wait
+4. Classes Utils
+<br>4.1. Metodos
+<br>4.2. Data
+<br>4.3. Wait
 
 ### Objetivo do wiki do projeto
 
