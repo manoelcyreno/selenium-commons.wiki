@@ -5,42 +5,44 @@ The configuration file (`com/liferay/gs/testFramework/configuration.properties`)
 defaultPropertiesFile=`/opt/liferay/defaulProperties.properties`
 PhantomJS_Path=`/opt/liferay/web_drivers/phantomjs/bin/phantomjs`
 GeckoDriver_Path=`/opt/liferay/web_drivers/geckodriver`
+ChromeDriver_Path=`/opt/liferay/web_drivers/chromedriver`
 
 ## How to use
 
 The user must create this folder in the directory: `/opt/liferay/web_drivers`
 - For use the geckoDriver the user need make the download of the `geckoDriver` and put inside the folder previously created.
+- For use the chromeDriver the user need make the download of the `chromedriver` and put inside the folder previously created.
 - For use the PhantomJS Driver the user need make the download of the `PhantomJS` and put inside the folder previously created.
 
 The user need create a new file `defaulProperties.properties` on `/opt/liferay/`. Like the example below:
 
-    environment=http://www.google.com.br
-    linkToLogOut=:8080/c/portal/logout
+    environment=http://localhost:8080
+    linkToLogOut=/c/portal/logout
     SeleniumGridMachine=http://cloud-10-0-40-32:5555/wd/hub
     
     #The browser atribute to use SELENIUM GRID should be received: firefox, chrome, ie.
-    #For use a localhost configuration (Selenium IDE) set to use "default" for use the Firefox or phantomjs.
-    browser=default
-    time-out=30
+    #For use a localhost configuration (Selenium IDE) set to use "defaultFF" for use the Firefox browser or "defaultGC" for use the Google Chrome browser or phantomjs.
+    browser=defaultGC
+    time-out=10
     
     #The standard of the files should be: 01.jpg until 05.jpg
     #This Path will be used on Remote Browsers (by Selenium Grid)
     PathWithAttachFiles=C:\\\\screenshots\\
 
 environment=`Home page URL`
-> Example: http://www.google.com.br
+> Example: http://localhost:8080
 
 linkToLogOut=`logout URL`
-> Example: :8080/c/portal/logout
+> Example: /c/portal/logout
 
 SeleniumGridMachine=`Access to Selenium Grid URL`
 > Example: http://cloud-10-0-40-32:5555/wd/hub
 
-browser=`browser default`
-> Example: firefox, chrome, ie (This three are used by Selenium Grid) phantomjs or default(for environment localhost, the default use the Firefox browser)
+browser=`defaultGC`
+> Example: firefox, chrome, ie (This three are used by Selenium Grid) phantomjs or defaultFF(for environment localhost, this use the Firefox browser) or defaultGC(for environment localhost, this use the Google Chrome browser)
 
 time-out=`time out default`
-> Example: 30 (defined time in seconds)
+> Example: 10 (defined time in seconds)
 
 PathWithAttachFiles=`Path where is located the images will be used on remote browsers.`
 > Example: C:\\\\screenshots\\
