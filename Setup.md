@@ -1,4 +1,4 @@
-### Configuration:
+### Setup steps:
 
 The configuration file (`com/liferay/gs/testFramework/configuration.properties`) of the framework set just 3 variables.
 
