@@ -32,6 +32,10 @@ The user need create a new file `defaulProperties.properties` on `/opt/liferay/`
 environment=`Home page URL`
 > Example: http://localhost:8080
 
+Remember to setup the URL in your @before 
+> UtilsKeys.DRIVER.get(UtilsKeys.getUrlToHome());
+
+
 linkToLogOut=`logout URL`
 > Example: /c/portal/logout
 
