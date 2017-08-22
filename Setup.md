@@ -14,7 +14,7 @@ The user must create this folder in the directory: `/opt/liferay/web_drivers`
 - For use the chromeDriver the user need make the download of the `chromedriver` and put inside the folder previously created.
 - For use the PhantomJS Driver the user need make the download of the `PhantomJS` and put inside the folder previously created.
 
-The user need create a new file `defaulProperties.properties` on `/opt/liferay/`. Like the example below:
+The user need create a new file `defaultProperties.properties` on `/opt/liferay/`. Like the example below:
 
     environment=http://localhost:8080
     linkToLogOut=/c/portal/logout
