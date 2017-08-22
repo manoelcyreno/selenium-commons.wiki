@@ -2,7 +2,7 @@
 
 The configuration file (`com/liferay/gs/testFramework/configuration.properties`) of the framework set just 3 variables.
 
-defaultPropertiesFile=`/opt/liferay/defaulProperties.properties`
+defaultPropertiesFile=`/opt/liferay/defaultProperties.properties`
 PhantomJS_Path=`/opt/liferay/web_drivers/phantomjs/bin/phantomjs`
 GeckoDriver_Path=`/opt/liferay/web_drivers/geckodriver`
 ChromeDriver_Path=`/opt/liferay/web_drivers/chromedriver`
@@ -42,7 +42,7 @@ linkToLogOut=`logout URL`
 SeleniumGridMachine=`Access to Selenium Grid URL`
 > Example: http://cloud-10-0-40-32:5555/wd/hub
 
-browser=`defaultGC`
+browser=`defaultFF`
 > Example: firefox, chrome, ie (This three are used by Selenium Grid) phantomjs or defaultFF(for environment localhost, this use the Firefox browser) or defaultGC(for environment localhost, this use the Google Chrome browser)
 
 time-out=`time out default`
