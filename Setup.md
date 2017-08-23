@@ -21,8 +21,10 @@ The user need create a new file `defaultProperties.properties` on `/opt/liferay/
     SeleniumGridMachine=http://cloud-10-0-40-32:5555/wd/hub
     
     #The browser atribute to use SELENIUM GRID should be received: firefox, chrome, ie.
-    #For use a localhost configuration (Selenium IDE) set to use "defaultFF" for use the Firefox browser or "defaultGC" for use the Google Chrome browser or phantomjs.
-    browser=defaultGC
+    #For use a localhost configuration (Selenium IDE) set to use:
+    #'defaultFF' for use the Firefox browser or 'defaultGC' for use the Google Chrome browser
+    #or 'phantomjs' or 'defaultGCHeadless' Google Chrome Headless browser.
+    browser=defaultGCHeadless
     time-out=10
     
     #The standard of the files should be: 01.jpg until 05.jpg
@@ -35,15 +37,14 @@ environment=`Home page URL`
 Remember to setup the URL in your @before 
 > UtilsKeys.DRIVER.get(UtilsKeys.getUrlToHome());
 
-
 linkToLogOut=`logout URL`
 > Example: /c/portal/logout
 
 SeleniumGridMachine=`Access to Selenium Grid URL`
 > Example: http://cloud-10-0-40-32:5555/wd/hub
 
-browser=`defaultFF`
-> Example: firefox, chrome, ie (This three are used by Selenium Grid) phantomjs or defaultFF(for environment localhost, this use the Firefox browser) or defaultGC(for environment localhost, this use the Google Chrome browser)
+browser=`defaultGCHeadless`
+> Example: firefox, chrome, ie (This three are used by Selenium Grid) 'defaultFF' (for environment localhost, this use the Firefox browser) or 'defaultGC' (for environment localhost, this use the Google Chrome browser) or 'defaultGCHeadless' (for environment localhost, this use the Google Chrome Headless browser)
 
 time-out=`time out default`
 > Example: 10 (defined time in seconds)
