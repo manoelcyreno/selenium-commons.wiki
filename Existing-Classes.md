@@ -22,7 +22,7 @@
 <br>4.3.4. getWaitDriver()
 <br>4.3.5. waitLongTime()
 <br>4.3.6. waitMediumTime()
-<br>4.3.7. waitShortT3me()
+<br>4.3.7. waitShortTime()
 <br>4.4. **Keys**
 <br>4.4.1. getAttachFilePath()
 <br>4.4.2. getGeckoDriverPath()
