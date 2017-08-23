@@ -19,11 +19,16 @@ The user need create a new file `defaultProperties.properties` on `/opt/liferay/
     environment=http://localhost:8080
     linkToLogOut=/c/portal/logout
     SeleniumGridMachine=http://cloud-10-0-40-32:5555/wd/hub
+    OR
+    SeleniumGridDockerPath=http://localhost:4444/wd/hub 
     
     #The browser atribute to use SELENIUM GRID should be received: firefox, chrome, ie.
     #For use a localhost configuration (Selenium IDE) set to use:
-    #'defaultFF' for use the Firefox browser or 'defaultGC' for use the Google Chrome browser
-    #or 'phantomjs' or 'defaultGCHeadless' Google Chrome Headless browser.
+    #'defaultFF' for use the Firefox browser 
+    #'defaultGC' for use the Google Chrome browser
+    #'phantomjs' to use PhantomJS Headless browser
+    #'defaultGCHeadless' Google Chrome Headless browser.
+    #'dockerGC' to use docker with Selenium grid hub with Google Chrome
     browser=defaultGCHeadless
     time-out=10
     
