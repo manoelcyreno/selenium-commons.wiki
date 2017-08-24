@@ -1,6 +1,6 @@
 Trying GRID with Docker browser hub
 
-First things to do - Setup
+First things to do - Install
 
 Install Docker on your machine. https://docs.docker.com/engine/installation/#supported-platforms
 Start docker.
@@ -19,3 +19,6 @@ and check selenium standalone there and start container
 
 2. Run tests setting up to Docker container
 > browser=dockerGC (via defaultProperties.properties)
+
+## References
+1. [Wiki Selenium Docker](https://github.com/SeleniumHQ/docker-selenium/wiki/Getting-Started-with-Hub-and-Nodes)
