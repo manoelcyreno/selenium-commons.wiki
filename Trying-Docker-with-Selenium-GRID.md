@@ -1,0 +1,21 @@
+Trying GRID with Docker browser hub
+
+First things to do - Setup
+
+Install Docker on your machine. https://docs.docker.com/engine/installation/#supported-platforms
+Start docker.
+To check containers in docker run
+
+> docker ps -a
+
+To setup selenium + Docker:
+
+1. download container image
+> docker pull selenium/hub
+> docker pull selenium/standalone-chrome
+and check selenium standalone there and start container
+> docker images 
+> docker run -p 4444:4444 --name selenium-chrome selenium/standalone-chrome
+
+2. Run tests setting up to Docker container
+> browser=dockerGC (via defaultProperties.properties)
