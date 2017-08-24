@@ -22,3 +22,4 @@ and check selenium standalone there and start container
 
 ## References
 1. [Wiki Selenium Docker](https://github.com/SeleniumHQ/docker-selenium/wiki/Getting-Started-with-Hub-and-Nodes)
+2. [Selenium Docker Images Repository](https://hub.docker.com/u/selenium/)
