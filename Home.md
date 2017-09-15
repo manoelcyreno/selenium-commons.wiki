@@ -12,10 +12,10 @@ Maven:
 `<dependency>
 <groupId>com.liferay.gs</groupId>
 <artifactId>lfrgs-selenium-commons</artifactId>
-<version>1.0.2</version>
+<version>2.0.1</version>
 <type>pom</type>
 </dependency>`
 
 Gradle:
-`compile 'com.liferay.gs:lfrgs-selenium-commons:1.0.2'`
+`compile 'com.liferay.gs:lfrgs-selenium-commons:2.0.1'`
 
