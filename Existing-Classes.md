@@ -3,19 +3,24 @@
 <br> 1.1. Apply the rule `ScreenshotRule`, this rule took a screenshot in the exact moment of the test fail.
 <br> 1.2. Define the behavior of beforeClass()
 <br> 1.3. Define the behavior of afterClass()
+
 2. Selenium Class
+
 3. Configuration O.S. Class
+
 4. Common Classes
 <br>4.1. **SeleniumCommonMethods**
 <br>4.1.1. **getPathOfImageFile():** Return the path of the image saved on (local environment)
 <br>4.1.2. **setPathToAttachFile(imageExtension):** Save one image on "reports/screenshots/" (local environment) on Grid is the image is saved on path defined on defaultProperties.properties on "PathWithAttachFiles" variable.
 <br>4.1.3. **removeScreenshots():** Delete the screenshot saved on "/reports/screenshots/", that start with "Screenshot_"
 <br>UPDATE TOPICS.
+
 <br>4.2. **SeleniumDateMethods**
 <br>4.2.1. **dateCurrent():** Return the current day.
 <br>4.2.2. **dateFutureDay():** Return the day +1 of the current day ("tomorrow").
 <br>4.2.3. **dateFutureYear():** Return the current day on the next year.
 <br>4.2.4. **datePastDay():** Return the day -1 of the current day, ("yesterday").
+
 <br>4.3. **SeleniumWaitMethods**
 <br>4.3.1. **findElementWithFluentWait(By, Function<By, ExpectedCondition>...):** Return the element that are using the FluentWait, with the implicit timeout defined on parameter "time-out" saved on defaultProperties.properties file. This method are using the getFluentWait(), however I recommend the use of this wait when the element that you are waiting have relationship with JavaScript function and if you are using Java 8, because this method use a lambda expression.
 <br>4.3.2. **findElementWithWaitDriver(By, Function<By, ExpectedCondition>...):** Return the WebDriverWait element, with the implicit timeout defined on parameter "time-out" saved on defaultProperties.properties file. This method are using the getWaitDriver(), however I recommend the use of this wait when the element that you are waiting haven't relationship with JavaScript function and if you are using Java 8, because this method use a lambda expression.
@@ -24,6 +29,7 @@
 <br>4.3.5. **waitLongTime():** Wait 2 seconds.
 <br>4.3.6. **waitMediumTime():** Wait 1 second.
 <br>4.3.7. **waitShortTime():** Wait 0,4 seconds.
+
 <br>4.4. **SeleniumReadPropertyKeys**
 <br>4.4.1. **getAttachFilePath():** Return the value of the parameter "PathWithAttachFiles" saved on defaultProperties.properties file.
 <br>4.4.2. **getGeckoDriverPath():** Return the path of the geckodriver driver must be installed.
