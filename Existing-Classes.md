@@ -9,6 +9,7 @@
 3. Configuration O.S. Class
 
 4. Common Classes
+
 <br>4.1. **SeleniumCommonMethods**
 <br>4.1.1. **getPathOfImageFile():** Return the path of the image saved on (local environment)
 <br>4.1.2. **setPathToAttachFile(imageExtension):** Save one image on "reports/screenshots/" (local environment) on Grid is the image is saved on path defined on defaultProperties.properties on "PathWithAttachFiles" variable.
@@ -38,3 +39,4 @@
 <br>4.4.5. **getSeleniumGridMachine():** Return the value of the parameter "SeleniumGridMachine" saved on defaultProperties.properties file.
 <br>4.4.6. **getTimeOut():** Return the value of the parameter "time-out" saved on defaultProperties.properties file, but if not exist on "defaultProperties.properties" file, then will use the default value "10".
 <br>4.4.7. **getUrlToHome():** Return the value of the parameter "environment" saved on defaultProperties.properties file, but if not exist on "defaultProperties.properties" file, then will use the default value "http://localhost:8080".
+UPDATE TOPICS.
