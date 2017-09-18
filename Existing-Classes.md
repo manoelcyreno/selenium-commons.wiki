@@ -45,3 +45,4 @@
 <br>4.4.9. **getGeckoDriverPath():** Return the path of the gecko driver driver must be installed.
 <br>4.4.10. **getChromeDriverPath():** Return the path of the chrome driver driver must be installed.
 <br>4.4.11. **getDefaultPropertiesFilePath():** Return the path of the defaultProperties.properties must be installed.
+<br>4.4.12. **DRIVER:** Return the webdriver configured to be used according the value defined on "getPlatformName()". This variable will used a lot of times in your code, when you will make any interaction with the browser.
