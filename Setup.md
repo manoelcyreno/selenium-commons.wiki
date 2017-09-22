@@ -31,9 +31,6 @@ The user need create a new file `defaultProperties.properties` on `C:/Liferay/`.
 
     environment=http://localhost:8080
     linkToLogOut=/c/portal/logout
-    SeleniumGridMachine=http://cloud-10-0-40-32:5555/wd/hub
-    OR
-    SeleniumGridDockerPath=http://localhost:4444/wd/hub 
     
     #The browser atribute to use SELENIUM GRID should be received: firefox, chrome, ie.
     #For use a localhost configuration (Selenium IDE) set to use:
@@ -45,27 +42,34 @@ The user need create a new file `defaultProperties.properties` on `C:/Liferay/`.
     browser=defaultGCHeadless
     time-out=10
     
+    #GRID Configuration
+    SeleniumGridMachine=http://cloud-10-0-40-32:5555/wd/hub
+    SeleniumGridDockerPath=http://localhost:4444/wd/hub
+    
     #The standard of the files should be: 01.jpg until 05.jpg
     #This Path will be used on Remote Browsers (by Selenium Grid)
     PathWithAttachFiles=C:\\\\screenshots\\
 
 environment=`Home page URL`
-> Example: http://localhost:8080
+> Default Value if this parameter is not configured: http://localhost:8080
 
 Remember to setup the URL in your @before 
-> UtilsKeys.DRIVER.get(UtilsKeys.getUrlToHome());
+> SeleniumReadPropertyKeys.DRIVER.get(SeleniumReadPropertyKeys.getUrlToHome());
 
 linkToLogOut=`logout URL`
-> Example: /c/portal/logout
+>  Default Value if this parameter is not configured: /c/portal/logout
 
 SeleniumGridMachine=`Access to Selenium Grid URL`
 > Example: http://cloud-10-0-40-32:5555/wd/hub
+
+SeleniumGridDockerPath=`Access to Selenium Grid by Docker`
+> Example: http://localhost:4444/wd/hub
 
 browser=`defaultGCHeadless`
 > Example: firefox, chrome, ie (This three are used by Selenium Grid) 'defaultFF' (for environment localhost, this use the Firefox browser) or 'defaultGC' (for environment localhost, this use the Google Chrome browser) or 'defaultGCHeadless' (for environment localhost, this use the Google Chrome Headless browser)
 
 time-out=`time out default`
-> Example: 10 (defined time in seconds)
+> Default Value if this parameter is not configured: 10 (defined time in seconds)
 
 PathWithAttachFiles=`Path where is located the images will be used on remote browsers.`
 > Example: C:\\\\screenshots\\
