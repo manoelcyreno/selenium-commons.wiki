@@ -9,12 +9,12 @@ Centralize all information related to the development of automated tests of the 
 ## Import on Project
 
 Maven:
-`<dependency>
-<groupId>com.liferay.gs</groupId>
-<artifactId>lfrgs-selenium-commons</artifactId>
-<version>2.0.1</version>
-<type>pom</type>
-</dependency>`
+<br> `<dependency>`
+<br> `<groupId>com.liferay.gs</groupId>`
+<br> `<artifactId>lfrgs-selenium-commons</artifactId>`
+<br> `<version>2.0.1</version>`
+<br> `<type>pom</type>`
+<br> `</dependency>`
 
 Gradle:
 `compile 'com.liferay.gs:lfrgs-selenium-commons:2.0.1'`
