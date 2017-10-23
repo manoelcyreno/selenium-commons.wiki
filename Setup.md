@@ -1,28 +1,10 @@
-## How to use with Gradle in one Programming IDE (e.g. Eclipse IDE)
+## How to use:
 The user must create this folder in your project folder following the example below:
 - lfrgs-tests-samples/modules/tests/functional-tests/**SeleniumProperties**/
 
 - For use, the geckoDriver the user need make the download of the `geckoDriver` and put inside the folder previously created.
 - For use, the chromeDriver the user need make the download of the `chromedriver` and put inside the folder previously created.
 - Create a new file `SeleniumPropertyKeys.properties`.
-
-## How to use with Gradle Command
-
-### Unix O.S.
-
-The user must create this folder in the directory: `/opt/liferay/web_drivers`
-- For use, the geckoDriver the user need make the download of the `geckoDriver` and put inside the folder previously created.
-- For use, the chromeDriver the user need make the download of the `chromedriver` and put inside the folder previously created.
-
-The user need create a new file `SeleniumPropertyKeys.properties` on `/opt/liferay/`.
-
-### Windows O.S.
-
-The user must create this folder in the directory: `C:/Liferay/web_drivers`
-- For use the geckoDriver: the user needs make the download of the `geckoDriver.exe` and put inside the folder previously created.
-- For use the chromeDriver: the user needs make the download of the `chromedriver.exe` and put inside the folder previously created.
-
-The user need create a new file `SeleniumPropertyKeys.properties` on `C:/Liferay/`.
 
 ### Example of SeleniumPropertyKeys.properties
 
