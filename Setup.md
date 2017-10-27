@@ -6,7 +6,7 @@ The user must create this folder in your project folder following the example be
 - For use, the chromeDriver the user need make the download of the `chromedriver` and put inside the folder previously created.
 - Create a new file `SeleniumPropertyKeys.properties`.
 
-If this configuration above was not created, the Framework will search the files on:
+If this configuration above is not created, the Framework will search the files on:
 - `SeleniumPropertyKeys.properties`, on "/opt/liferay" or "C:/liferay/"
 - `geckoDriver` and/or `chromedriver`, on "/opt/liferay/web_drivers" or "C:/liferay/web_drivers"
 
