@@ -1,3 +1,5 @@
+# This project is deprecated/was discontinued, the new one is: [Framework Tests based on Selenium](https://bitbucket.org/gs-br/frw-selenium-commons)
+
 # Welcome to Framework Tests based on Selenium
 
 The Framework Tests based on Selenium is one tool with a focus on accelerating the development of automated tests process, creating a minimum database of infrastructure to be used in any kind of GS fullcycle project.
